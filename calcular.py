@@ -26,30 +26,34 @@ def mostrar_menu():
     print("4. Dividir")
     print("5. Salir")
 
-while True:
-    mostrar_menu()
-    opcion = input("Selecciona una opción (1-5): ")
+def main():
+  while True:
+      mostrar_menu()
+      opcion = input("Selecciona una opción (1-5): ")
 
-    if opcion == "5":
-        print("¡Hasta luego!")
-        break
+      if opcion == "5":
+          print("¡Hasta luego!")
+          break
 
-    try:
-        a = float(input("Introduce el primer número: "))
-        b = float(input("Introduce el segundo número: "))
+      try:
+          a = float(input("Introduce el primer número: "))
+          b = float(input("Introduce el segundo número: "))
 
-        if opcion == "1":
-            resultado = sumar(a, b)
-        elif opcion == "2":
-            resultado = restar(a, b)
-        elif opcion == "3":
-            resultado = multiplicar(a, b)
-        elif opcion == "4":
-            resultado = dividir(a, b)
-        else:
-            print("Opción no válida.")
-            continue
+          if opcion == "1":
+              resultado = sumar(a, b)
+          elif opcion == "2":
+              resultado = restar(a, b)
+          elif opcion == "3":
+              resultado = multiplicar(a, b)
+          elif opcion == "4":
+              resultado = dividir(a, b)
+          else:
+              print("Opción no válida.")
+              continue
 
-        print(f"Resultado: {resultado}")
-    except ValueError as e:
-        print(f"Error: {e}")
+          print(f"Resultado: {resultado}")
+      except ValueError as e:
+          print(f"Error: {e}")
+if __name__ == "__main__":
+    main()
+    print("fin del programa")
